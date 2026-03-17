@@ -10,7 +10,7 @@ const BLOGS = [
         title: 'How Runtime Solutions is Powering the Future of E-Commerce',
         description:
             'Discover how Runtime Solutions helps D2C brands and retailers build scalable, feature-rich online stores with modern tech...',
-        image: '/blog1.jpg',
+        image: '/blog1.png',
         link: '#',
     },
     {
@@ -18,7 +18,7 @@ const BLOGS = [
         title: 'Multi Vendor Marketplaces: The Complete Guide for 2025',
         description:
             'Everything you need to know about building, launching, and scaling a multi vendor marketplace platform...',
-        image: '/blog2.jpg',
+        image: '/blog2.png',
         link: '#',
     },
     {
@@ -26,7 +26,7 @@ const BLOGS = [
         title: 'ONDC-Ready Architecture: What It Means for Your Business',
         description:
             'As India embraces ONDC, learn how building an ONDC-compliant architecture gives your marketplace a competitive edge...',
-        image: '/blog3.jpg',
+        image: '/blog3.png',
         link: '#',
     },
 ];
@@ -75,7 +75,7 @@ const Blogs = () => {
     }, []);
 
     return (
-        <section className="relative w-full font-['Poppins'] bg-white"
+        <section id="blogs" className="relative w-full font-['Poppins'] bg-white"
             style={{ paddingTop: '70px', paddingBottom: '80px' }}>
 
             {/* ── "Blogs & Articles" pill label ── */}

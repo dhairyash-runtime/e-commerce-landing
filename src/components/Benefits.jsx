@@ -6,221 +6,225 @@ import { DotLottieReact } from '@lottiefiles/dotlottie-react';
    SVG ILLUSTRATIONS
 ───────────────────────────────────────────── */
 
-/** Card 1 – API Lifecycle Management
- *  Shows: laptop open, coloured vertical bar-chart pillars rising from it,
- *  a dashed curved arrow over the top, a small paper-plane icon.
- */
-const IllustrationLifecycle = () => (
+/** Card 1 – Single Vendor E-Commerce */
+const IllustrationStorefront = () => (
     <svg viewBox="0 0 520 240" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
-        {/* ── Laptop body ── */}
-        <rect x="10" y="60" width="195" height="140" rx="10" fill="#1e293b" />
-        {/* screen bezel */}
-        <rect x="18" y="68" width="179" height="115" rx="6" fill="#0f172a" />
-        {/* traffic-light dots */}
-        <circle cx="32" cy="76" r="4" fill="#ef4444" />
-        <circle cx="46" cy="76" r="4" fill="#f59e0b" />
-        <circle cx="60" cy="76" r="4" fill="#22c55e" />
-        {/* screen content – mini bar chart */}
-        <rect x="28" y="92" width="12" height="55" rx="2" fill="#218CA1" opacity="0.35" />
-        <rect x="46" y="108" width="12" height="39" rx="2" fill="#218CA1" opacity="0.55" />
-        <rect x="64" y="87" width="12" height="60" rx="2" fill="#218CA1" opacity="0.75" />
-        <rect x="82" y="98" width="12" height="49" rx="2" fill="#218CA1" opacity="0.95" />
-        <rect x="100" y="80" width="12" height="67" rx="2" fill="#3949AB" opacity="0.7" />
-        <rect x="118" y="92" width="12" height="55" rx="2" fill="#218CA1" opacity="0.5" />
-        {/* baseline */}
-        <line x1="28" y1="150" x2="175" y2="150" stroke="#334155" strokeWidth="1.5" />
-        {/* small text rows */}
-        <rect x="28" y="157" width="80" height="4" rx="2" fill="#334155" />
-        <rect x="28" y="165" width="60" height="4" rx="2" fill="#334155" />
-        {/* laptop base / hinge */}
-        <path d="M10 200 L0 220 L215 220 L205 200 Z" fill="#94a3b8" opacity="0.4" />
-        <rect x="0" y="218" width="215" height="5" rx="2.5" fill="#64748b" opacity="0.6" />
+        {/* Browser Window */}
+        <rect x="100" y="40" width="320" height="180" rx="10" fill="#1e293b" />
+        <rect x="100" y="40" width="320" height="24" fill="#0f172a" rx="10" clipPath="inset(0 0 160 0)" />
+        <circle cx="116" cy="52" r="4" fill="#ef4444" />
+        <circle cx="128" cy="52" r="4" fill="#f59e0b" />
+        <circle cx="140" cy="52" r="4" fill="#22c55e" />
+        
+        {/* Store Header */}
+        <rect x="120" y="74" width="280" height="40" rx="6" fill="#3949AB" opacity="0.8" />
+        <rect x="130" y="86" width="60" height="16" rx="4" fill="white" opacity="0.9" />
+        
+        {/* Cart Icon */}
+        <g>
+            <path d="M370 86 L376 96 L386 96 M376 96 L380 102 L368 102 Z" stroke="white" strokeWidth="2" fill="none" />
+            <circle cx="372" cy="106" r="2" fill="white" />
+            <circle cx="378" cy="106" r="2" fill="white" />
+            <animateTransform attributeName="transform" type="translate" values="0,0; 2,0; 0,0" dur="2s" repeatCount="indefinite" />
+        </g>
 
-        {/* ── Coloured pillars (right side, rising from a platform) ── */}
-        {/* platform */}
-        <rect x="220" y="195" width="290" height="6" rx="3" fill="#3949AB" opacity="0.8" />
-        {/* pillars */}
-        <rect x="234" y="135" width="32" height="60" rx="4" fill="#218CA1" opacity="0.95" />
-        <rect x="276" y="115" width="32" height="80" rx="4" fill="#DEDB00" opacity="0.9" />
-        <rect x="318" y="95" width="32" height="100" rx="4" fill="#1e293b" opacity="0.9" />
-        <rect x="360" y="130" width="32" height="65" rx="4" fill="#218CA1" opacity="0.7" />
-        <rect x="402" y="110" width="32" height="85" rx="4" fill="#7c3aed" opacity="0.65" />
-        <rect x="444" y="145" width="32" height="50" rx="4" fill="#218CA1" opacity="0.5" />
-        {/* pillar details */}
-        <rect x="240" y="142" width="20" height="4" rx="2" fill="white" opacity="0.5" />
-        <rect x="240" y="152" width="14" height="4" rx="2" fill="white" opacity="0.3" />
-        <rect x="282" y="122" width="20" height="4" rx="2" fill="white" opacity="0.5" />
-        <rect x="324" y="102" width="20" height="4" rx="2" fill="white" opacity="0.5" />
+        {/* Product Grid */}
+        <g>
+            <rect x="120" y="124" width="85" height="70" rx="6" fill="#218CA1" opacity="0.4" />
+            <rect x="128" y="132" width="69" height="40" rx="4" fill="#218CA1" opacity="0.8" />
+            <rect x="128" y="178" width="40" height="6" rx="3" fill="white" opacity="0.6" />
+        </g>
 
-        {/* ── Connection lines from laptop to pillars ── */}
-        <path d="M205 130 Q218 130 234 145" stroke="#218CA1" strokeWidth="1.8" strokeDasharray="5 4" opacity="0.55" fill="none" />
-        <path d="M205 155 Q218 165 234 175" stroke="#218CA1" strokeWidth="1.8" strokeDasharray="5 4" opacity="0.4" fill="none" />
+        <g>
+            <rect x="215" y="124" width="85" height="70" rx="6" fill="#f59e0b" opacity="0.4" />
+            <rect x="223" y="132" width="69" height="40" rx="4" fill="#f59e0b" opacity="0.8" />
+            <rect x="223" y="178" width="40" height="6" rx="3" fill="white" opacity="0.6" />
+        </g>
 
-        {/* ── Dashed curved arc (top) ── */}
-        <path d="M240 70 Q360 20 480 65" stroke="#218CA1" strokeWidth="2" strokeDasharray="8 6" opacity="0.45" fill="none" />
+        <g>
+            <rect x="310" y="124" width="85" height="70" rx="6" fill="#10b981" opacity="0.4" />
+            <rect x="318" y="132" width="69" height="40" rx="4" fill="#10b981" opacity="0.8" />
+            <rect x="318" y="178" width="40" height="6" rx="3" fill="white" opacity="0.6" />
+        </g>
 
-        {/* ── Paper-plane icon ── */}
-        <path d="M455 50 L490 38 L478 72 L468 60 Z" fill="#218CA1" opacity="0.85" />
-        <path d="M468 60 L478 72" stroke="#218CA1" strokeWidth="1.5" opacity="0.6" fill="none" />
-        <path d="M455 50 L468 60" stroke="white" strokeWidth="1.2" opacity="0.7" fill="none" />
-
-        {/* ── Pie / donut in laptop corner ── */}
-        <circle cx="162" cy="108" r="18" fill="none" stroke="#218CA1" strokeWidth="9"
-            strokeDasharray="25 88" strokeDashoffset="0" opacity="0.5" />
-        <circle cx="162" cy="108" r="18" fill="none" stroke="#3949AB" strokeWidth="9"
-            strokeDasharray="18 95" strokeDashoffset="-25" opacity="0.45" />
-        <circle cx="162" cy="108" r="18" fill="none" stroke="#f59e0b" strokeWidth="9"
-            strokeDasharray="10 103" strokeDashoffset="-43" opacity="0.4" />
+        {/* Delivery Box / Package floating */}
+        <g>
+            <rect x="40" y="160" width="50" height="50" rx="6" fill="#DEDB00" opacity="0.9" transform="rotate(-10 40 160)" />
+            <path d="M40 160 L90 151" stroke="#bca800" strokeWidth="4" fill="none" transform="rotate(-10 40 160)" />
+            <path d="M65 160 L65 210" stroke="#bca800" strokeWidth="4" fill="none" transform="rotate(-10 40 160)" />
+            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-15; 0,0" dur="4s" repeatCount="indefinite" />
+        </g>
+        
+        {/* Floating Credit Card */}
+        <g>
+            <rect x="430" y="90" width="60" height="38" rx="6" fill="#7c3aed" opacity="0.9" transform="rotate(15 430 90)" />
+            <rect x="430" y="98" width="60" height="8" fill="#4c1d95" opacity="0.5" transform="rotate(15 430 90)" />
+            <animateTransform attributeName="transform" type="translate" values="0,0; 0,10; 0,0" dur="3.5s" repeatCount="indefinite" />
+        </g>
     </svg>
 );
 
-/** Card 2 – Cloud Native
- *  Shows: bold orange cloud shape (layered), dashed orbit rings, phone silhouette on the right edge.
- */
-const IllustrationCloud = () => (
+/** Card 2 – Multi Vendor Marketplace */
+const IllustrationMarketplace = () => (
     <svg viewBox="0 0 480 240" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
-        {/* ── Dashed orbit arcs ── */}
-        <ellipse cx="230" cy="130" rx="185" ry="115" stroke="#218CA1" strokeWidth="2"
-            strokeDasharray="10 8" opacity="0.25" fill="none" />
-        <ellipse cx="230" cy="130" rx="140" ry="88" stroke="#218CA1" strokeWidth="1.5"
-            strokeDasharray="7 6" opacity="0.18" fill="none" />
+        {/* Center platform */}
+        <ellipse cx="240" cy="180" rx="120" ry="30" fill="#218CA1" opacity="0.2" />
+        <ellipse cx="240" cy="175" rx="100" ry="25" fill="#3949AB" opacity="0.4" />
+        
+        {/* Main Hub Store */}
+        <g>
+            <rect x="190" y="90" width="100" height="90" rx="8" fill="#1e293b" />
+            <path d="M185 90 L295 90 L285 60 L195 60 Z" fill="#218CA1" opacity="0.9" />
+            <rect x="210" y="120" width="60" height="60" rx="4" fill="#0f172a" />
+            <rect x="220" y="130" width="40" height="50" fill="#38bdf8" opacity="0.2" />
+            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4s" repeatCount="indefinite" />
+        </g>
 
-        {/* ── Cloud layers (orange → white) ── */}
-        {/* outermost glow */}
-        <path d="M118 170 Q82 170 68 148 Q54 126 72 108 Q72 78 104 72
-             Q118 52 144 58 Q162 40 188 46 Q214 28 238 36
-             Q266 22 290 42 Q322 34 338 58 Q366 50 378 76
-             Q398 88 386 112 Q402 136 378 152
-             Q376 172 350 172 Z"
-            fill="#218CA1" opacity="0.08" />
-        {/* mid cloud */}
-        <path d="M128 163 Q96 163 84 144 Q72 126 87 110 Q88 84 116 79
-             Q128 62 152 67 Q168 51 191 56 Q215 40 237 48
-             Q261 34 282 50 Q308 44 320 65 Q342 58 352 80
-             Q368 90 358 112 Q372 132 352 146 Q350 163 328 164 Z"
-            fill="#218CA1" opacity="0.18" />
-        {/* inner cloud */}
-        <path d="M140 156 Q112 156 102 140 Q92 124 104 112 Q105 90 128 86
-             Q140 72 160 76 Q174 62 194 67 Q216 53 235 60
-             Q256 48 272 62 Q294 57 302 76 Q316 85 308 104
-             Q320 120 302 133 Q300 148 282 150 Z"
-            fill="#218CA1" opacity="0.32" />
-        {/* main white cloud */}
-        <path d="M154 148 Q132 148 124 136 Q116 124 126 114 Q127 96 146 93
-             Q156 82 172 85 Q184 73 200 77 Q218 66 232 73
-             Q250 63 264 75 Q282 71 288 87 Q298 94 292 110
-             Q302 124 286 133 Q284 145 268 146 Z"
-            fill="white" opacity="0.96" />
+        {/* Vendor 1 (Left) */}
+        <g>
+            <rect x="80" y="120" width="70" height="60" rx="6" fill="#f59e0b" opacity="0.8" />
+            <path d="M75 120 L155 120 L145 100 L85 100 Z" fill="#fbbf24" stroke="#f59e0b" strokeWidth="2" />
+            <rect x="95" y="140" width="40" height="40" rx="2" fill="#fff" opacity="0.3" />
+            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="3s" repeatCount="indefinite" />
+        </g>
 
-        {/* ── Upload arrow inside cloud ── */}
-        <path d="M202 104 L210 94 L218 104" stroke="#218CA1" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-        <line x1="210" y1="94" x2="210" y2="122" stroke="#218CA1" strokeWidth="2.5" strokeLinecap="round" />
+        {/* Vendor 2 (Right) */}
+        <g>
+            <rect x="330" y="100" width="80" height="70" rx="6" fill="#10b981" opacity="0.8" />
+            <path d="M325 100 L415 100 L405 75 L335 75 Z" fill="#34d399" stroke="#10b981" strokeWidth="2" />
+            <rect x="350" y="125" width="40" height="45" rx="2" fill="#fff" opacity="0.3" />
+            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="3.5s" repeatCount="indefinite" />
+        </g>
 
-        {/* ── Small node circles ── */}
-        <circle cx="72" cy="82" r="16" fill="white" opacity="0.95" />
-        <rect x="62" y="75" width="20" height="14" rx="3" fill="#3949AB" opacity="0.55" />
-        <circle cx="72" cy="82" r="16" fill="none" stroke="#3949AB" strokeWidth="1.5" opacity="0.4" />
-
-        <circle cx="380" cy="88" r="16" fill="white" opacity="0.95" />
-        <rect x="370" y="81" width="20" height="14" rx="3" fill="#3949AB" opacity="0.55" />
-        <circle cx="380" cy="88" r="16" fill="none" stroke="#3949AB" strokeWidth="1.5" opacity="0.4" />
-
-        <circle cx="100" cy="205" r="13" fill="white" opacity="0.9" />
-        <rect x="92" y="199" width="16" height="12" rx="2" fill="#218CA1" opacity="0.5" />
-
-        {/* ── Dashes from nodes to cloud ── */}
-        <path d="M86 88  Q110 100 120 118" stroke="#218CA1" strokeWidth="1.5" strokeDasharray="5 4" opacity="0.35" fill="none" />
-        <path d="M365 95 Q340 108 310 120" stroke="#218CA1" strokeWidth="1.5" strokeDasharray="5 4" opacity="0.35" fill="none" />
-        <path d="M108 198 Q126 178 134 160" stroke="#218CA1" strokeWidth="1.5" strokeDasharray="5 4" opacity="0.3" fill="none" />
-
-        {/* ── Phone silhouette (right edge) ── */}
-        <rect x="434" y="70" width="38" height="68" rx="7" fill="#1e293b" opacity="0.85" />
-        <rect x="438" y="76" width="30" height="48" rx="4" fill="#0f172a" />
-        <rect x="448" y="122" width="10" height="4" rx="2" fill="#334155" />
-        <rect x="440" y="80" width="26" height="4" rx="2" fill="#218CA1" opacity="0.5" />
-        <rect x="440" y="88" width="20" height="3" rx="1.5" fill="#334155" />
-        <rect x="440" y="95" width="22" height="3" rx="1.5" fill="#334155" />
-        <rect x="440" y="102" width="18" height="3" rx="1.5" fill="#334155" />
+        {/* Connection networks */}
+        <path d="M150 160 Q170 170 190 160" stroke="#218CA1" strokeWidth="3" strokeDasharray="6 4" fill="none">
+            <animate attributeName="stroke-dashoffset" from="10" to="0" dur="1s" repeatCount="indefinite" />
+        </path>
+        <path d="M330 150 Q310 160 290 150" stroke="#218CA1" strokeWidth="3" strokeDasharray="6 4" fill="none">
+            <animate attributeName="stroke-dashoffset" from="0" to="10" dur="1s" repeatCount="indefinite" />
+        </path>
+        
+        {/* Floating coins or packages */}
+        <g>
+            <circle cx="160" cy="130" r="6" fill="#DEDB00" opacity="0.9" />
+            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-15; 0,0" dur="2.5s" repeatCount="indefinite" />
+        </g>
+        <g>
+            <circle cx="175" cy="115" r="4" fill="#DEDB00" opacity="0.7" />
+            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-20; 0,0" dur="3.2s" repeatCount="indefinite" />
+        </g>
+        <g>
+            <circle cx="310" cy="130" r="5" fill="#DEDB00" opacity="0.9" />
+            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10; 0,0" dur="2.8s" repeatCount="indefinite" />
+        </g>
     </svg>
 );
 
-/** Card 3 – Built for scale & performance  (small card) */
-const IllustrationScale = () => (
+/** Card 3 – Deployment Options */
+const IllustrationDeployment = () => (
     <svg viewBox="0 0 140 130" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
-        {/* bars */}
-        <rect x="12" y="82" width="18" height="36" rx="3" fill="#218CA1" opacity="0.25" />
-        <rect x="36" y="64" width="18" height="54" rx="3" fill="#218CA1" opacity="0.45" />
-        <rect x="60" y="44" width="18" height="74" rx="3" fill="#218CA1" opacity="0.7" />
-        <rect x="84" y="28" width="18" height="90" rx="3" fill="#218CA1" opacity="0.95" />
-        <rect x="108" y="52" width="18" height="66" rx="3" fill="#3949AB" opacity="0.55" />
-        {/* trend line */}
-        <polyline points="21,92 45,72 69,52 93,36" stroke="#1e293b" strokeWidth="2.5"
-            strokeLinecap="round" strokeLinejoin="round" fill="none" />
-        {/* arrow head */}
-        <path d="M86 33 L95 30 L92 40" stroke="#1e293b" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-        {/* baseline */}
-        <line x1="8" y1="122" x2="132" y2="122" stroke="#94a3b8" strokeWidth="1.5" opacity="0.5" />
+        {/* Cloud background */}
+        <g>
+            <path d="M45 50 Q45 35 60 30 Q70 10 90 20 Q110 20 105 45 Q125 50 115 65 L40 65 Q25 60 45 50 Z" fill="#218CA1" opacity="0.2" />
+            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4s" repeatCount="indefinite" />
+        </g>
+        
+        {/* Servers */}
+        <g>
+            <rect x="30" y="60" width="80" height="20" rx="4" fill="#1e293b" />
+            <rect x="30" y="85" width="80" height="20" rx="4" fill="#1e293b" />
+            <rect x="30" y="110" width="80" height="20" rx="4" fill="#1e293b" />
+            
+            <circle cx="45" cy="70" r="3" fill="#10b981">
+                <animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="45" cy="95" r="3" fill="#10b981">
+                <animate attributeName="opacity" values="1;0.2;1" dur="1s" begin="0.3s" repeatCount="indefinite" />
+            </circle>
+            <circle cx="45" cy="120" r="3" fill="#10b981">
+                <animate attributeName="opacity" values="1;0.2;1" dur="1s" begin="0.6s" repeatCount="indefinite" />
+            </circle>
+
+            <rect x="60" y="68" width="40" height="4" rx="2" fill="#334155" />
+            <rect x="60" y="93" width="30" height="4" rx="2" fill="#334155" />
+            <rect x="60" y="118" width="45" height="4" rx="2" fill="#334155" />
+            
+            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="3s" repeatCount="indefinite" />
+        </g>
+
+        {/* Upload Arrow */}
+        <g>
+            <path d="M70 45 L70 20 M60 30 L70 20 L80 30" stroke="#3949AB" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="2s" repeatCount="indefinite" />
+        </g>
     </svg>
 );
 
-/** Card 4 – Secure  (small card) */
-const IllustrationSecure = () => (
+/** Card 4 – Coupons & Promotions */
+const IllustrationCoupons = () => (
     <svg viewBox="0 0 130 130" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
-        {/* shield layers */}
-        <path d="M65 10 L18 30 L18 65 Q18 98 65 115 Q112 98 112 65 L112 30 Z"
-            fill="#218CA1" opacity="0.08" />
-        <path d="M65 18 L26 35 L26 65 Q26 92 65 107 Q104 92 104 65 L104 35 Z"
-            fill="#218CA1" opacity="0.18" />
-        <path d="M65 28 L36 42 L36 65 Q36 87 65 100 Q94 87 94 65 L94 42 Z"
-            fill="#218CA1" opacity="0.9" />
-        {/* checkmark */}
-        <path d="M50 64 L60 74 L82 52" stroke="white" strokeWidth="4.5"
-            strokeLinecap="round" strokeLinejoin="round" />
-        {/* lock shackle on shield */}
-        <rect x="54" y="38" width="22" height="16" rx="4" fill="white" opacity="0.25" />
-        <path d="M59 38 Q59 29 65 29 Q71 29 71 38" stroke="white" strokeWidth="2.2"
-            fill="none" strokeLinecap="round" />
-        {/* floating key card */}
-        <rect x="4" y="85" width="50" height="28" rx="7" fill="white"
-            style={{ filter: 'drop-shadow(0 3px 8px rgba(0,0,0,0.12))' }} />
-        <circle cx="18" cy="99" r="6" fill="#218CA1" opacity="0.3" />
-        <circle cx="18" cy="99" r="3.5" fill="#218CA1" />
-        <line x1="21" y1="99" x2="36" y2="99" stroke="#218CA1" strokeWidth="2" strokeLinecap="round" />
-        <line x1="33" y1="99" x2="33" y2="104" stroke="#218CA1" strokeWidth="2" strokeLinecap="round" />
-        <line x1="29" y1="99" x2="29" y2="103" stroke="#218CA1" strokeWidth="2" strokeLinecap="round" />
-        {/* RBAC tag */}
-        <rect x="76" y="88" width="50" height="22" rx="11" fill="#218CA1" opacity="0.12" />
-        <text x="85" y="103" fontSize="9" fill="#218CA1" fontWeight="600">RBAC</text>
+        <g>
+            {/* Main Tag */}
+            <path d="M25 65 L75 15 L115 15 L115 55 L65 105 Z" fill="#f59e0b" opacity="0.9" />
+            <path d="M20 70 L70 20 L110 20 L110 60 L60 110 Z" fill="#DEDB00" opacity="0.4" />
+            {/* Tag Hole */}
+            <circle cx="100" cy="30" r="5" fill="#fff" />
+            {/* Dotted Cut Line */}
+            <line x1="40" y1="50" x2="90" y2="100" stroke="#fff" strokeWidth="2" strokeDasharray="4 4" />
+            {/* Percentage Sign */}
+            <circle cx="65" cy="50" r="4" fill="#fff" />
+            <circle cx="85" cy="70" r="4" fill="#fff" />
+            <line x1="60" y1="75" x2="90" y2="45" stroke="#fff" strokeWidth="3" />
+            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="3.5s" repeatCount="indefinite" />
+        </g>
+
+        {/* Sparkles */}
+        <g>
+            <path d="M20 20 L25 10 L30 20 L40 25 L30 30 L25 40 L20 30 L10 25 Z" fill="#218CA1" opacity="0.8" />
+            <animateTransform attributeName="transform" type="scale" values="1;1.2;1" dur="2s" origin="25 25" repeatCount="indefinite" />
+        </g>
+        <g>
+            <path d="M100 80 L102 75 L104 80 L109 82 L104 84 L102 89 L100 84 L95 82 Z" fill="#3949AB" opacity="0.8" />
+            <animateTransform attributeName="transform" type="scale" values="1;0.8;1" dur="1.5s" origin="102 82" repeatCount="indefinite" />
+        </g>
     </svg>
 );
 
-/** Card 5 – Developer Centric  (small card) */
-const IllustrationDev = () => (
+/** Card 5 – White-Label Ready */
+const IllustrationWhiteLabel = () => (
     <svg viewBox="0 0 130 130" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
-        {/* code editor window */}
-        <rect x="8" y="12" width="114" height="80" rx="9" fill="#1e293b" />
-        <rect x="8" y="12" width="114" height="20" rx="9" fill="#0f172a" />
-        {/* traffic dots */}
-        <circle cx="22" cy="22" r="4" fill="#ef4444" />
-        <circle cx="34" cy="22" r="4" fill="#f59e0b" />
-        <circle cx="46" cy="22" r="4" fill="#22c55e" />
-        {/* code lines */}
-        <rect x="18" y="40" width="50" height="5" rx="2.5" fill="#218CA1" opacity="0.85" />
-        <rect x="18" y="52" width="70" height="4" rx="2" fill="#334155" />
-        <rect x="28" y="61" width="58" height="4" rx="2" fill="#334155" />
-        <rect x="28" y="70" width="45" height="4" rx="2" fill="#334155" />
-        <rect x="18" y="79" width="60" height="4" rx="2" fill="#334155" />
-        {/* bracket watermark */}
-        <text x="82" y="75" fontSize="32" fill="#218CA1" opacity="0.12" fontWeight="bold">{`</>`}</text>
-        {/* person */}
-        <circle cx="65" cy="108" r="10" fill="#218CA1" opacity="0.2" />
-        <circle cx="65" cy="105" r="6" fill="#218CA1" opacity="0.65" />
-        <path d="M52 120 Q65 112 78 120" stroke="#218CA1" strokeWidth="2.2" strokeLinecap="round" />
+        {/* Store UI */}
+        <g>
+            <rect x="20" y="30" width="90" height="70" rx="6" fill="#1e293b" />
+            <rect x="20" y="30" width="90" height="15" rx="6" fill="#0f172a" />
+            <circle cx="30" cy="37" r="2.5" fill="#ef4444" />
+            <circle cx="38" cy="37" r="2.5" fill="#f59e0b" />
+            <circle cx="46" cy="37" r="2.5" fill="#22c55e" />
+            {/* Brand placeholder / custom logo */}
+            <rect x="40" y="55" width="50" height="15" rx="4" fill="#3949AB" opacity="0.4" />
+            <rect x="40" y="78" width="20" height="8" rx="2" fill="#218CA1" opacity="0.6" />
+            <rect x="70" y="78" width="20" height="8" rx="2" fill="#218CA1" opacity="0.6" />
+            <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4s" repeatCount="indefinite" />
+        </g>
+        
+        {/* Paint brush / Wand */}
+        <g>
+            <path d="M105 45 L95 55 L100 65 L115 60 Z" fill="#DEDB00" opacity="0.9" />
+            <path d="M100 65 L85 80 L90 85 L105 70" fill="#218CA1" opacity="0.8" />
+            <animateTransform attributeName="transform" type="rotate" values="0 100 65; -10 100 65; 0 100 65" dur="2s" repeatCount="indefinite" />
+        </g>
+        
+        {/* Sparkles / Magic dust */}
+        <g>
+            <circle cx="110" cy="35" r="3" fill="#3949AB" />
+            <circle cx="90" cy="40" r="2" fill="#3949AB" />
+            <circle cx="115" cy="75" r="2.5" fill="#3949AB" />
+            <animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite" />
+        </g>
     </svg>
 );
 
 const StripedBg = () => {
-    // Replicate the yappes.com background exactly:
     // Base solid background with 24 stripes using a linear-gradient overlay
     const total = 24;
     return (
@@ -259,17 +263,14 @@ const LARGE_CARDS = [
         title: 'Single Vendor E-Commerce',
         description:
             'A complete online store solution for brands selling directly to customers — with product management, secure payments, order tracking, and coupon systems.',
-        // Lottie animation — replaces the SVG illustration for this card
-        lottieUrl: 'https://lottie.host/5c4f72d9-9a96-444e-b4d1-b6437989d5d1/QsUrKeZaFc.lottie',
-        Illustration: IllustrationLifecycle, // fallback
+        Illustration: IllustrationStorefront,
     },
     {
         id: 'multi-vendor',
         title: 'Multi Vendor Marketplace',
         description:
             'Build a scalable marketplace allowing multiple vendors to sell under one platform — with vendor onboarding, KYC, product approval, and commission management.',
-        lottieUrl: 'https://lottie.host/a4bc684c-bf70-41e8-b72c-eba61db94c88/bJbzYF3JU5.lottie',
-        Illustration: IllustrationCloud, // fallback
+        Illustration: IllustrationMarketplace,
     },
 ];
 
@@ -279,21 +280,21 @@ const SMALL_CARDS = [
         title: 'Deployment Options',
         description:
             'Cloud hosting, payment gateway integration, and ONDC compliance support — deploy your marketplace with enterprise-grade infrastructure.',
-        Illustration: IllustrationScale,
+        Illustration: IllustrationDeployment,
     },
     {
         id: 'coupons',
         title: 'Coupons & Promotions',
         description:
             'Built-in coupon system with flexible discount rules, promotional campaigns, and automated offer management to drive sales and retention.',
-        Illustration: IllustrationSecure,
+        Illustration: IllustrationCoupons,
     },
     {
         id: 'whitelabel',
         title: 'White-Label Ready',
         description:
             'Launch your own branded marketplace with fully customizable storefronts, admin dashboards, and vendor portals — no code changes needed.',
-        Illustration: IllustrationDev,
+        Illustration: IllustrationWhiteLabel,
     },
 ];
 
@@ -334,9 +335,8 @@ const Benefits = () => {
     };
 
     return (
-        <section className="relative w-full overflow-hidden font-['Poppins']">
-
-            {/* ── striped orange background ── */}
+        <section className="relative w-full overflow-hidden font-['Poppins']" id="benefits">
+            {/* ── striped background ── */}
             <StripedBg />
 
             {/* ── content ── */}
@@ -393,7 +393,7 @@ const Benefits = () => {
                                         {description}
                                     </p>
                                 </div>
-                                {/* illustration block — Lottie if available, else SVG */}
+                                {/* illustration block */}
                                 <div className="flex-1 flex items-end justify-center px-4 md:px-8 pb-0" style={{ minHeight: 240 }}>
                                     {lottieUrl ? (
                                         <div className="w-full" style={{ height: 240 }}>

@@ -7,7 +7,7 @@ const Navbar = () => {
     const lastScrollY = useRef(0);
 
     useEffect(() => {
-        const handleScroll = () => {
+        const handleScrollEvent = () => {
             const currentScrollY = window.scrollY;
 
             if (currentScrollY < 10) {
@@ -21,12 +21,32 @@ const Navbar = () => {
             lastScrollY.current = currentScrollY;
         };
 
-        window.addEventListener('scroll', handleScroll, { passive: true });
-        return () => window.removeEventListener('scroll', handleScroll);
+        window.addEventListener('scroll', handleScrollEvent, { passive: true });
+        return () => window.removeEventListener('scroll', handleScrollEvent);
     }, []);
 
-    const linkStyles = "hover:text-[#DEDB00] transition-colors";
-    const activeLinkStyles = "text-[#218CA1] w-12 item-center border-b-2 border-[#218CA1] pb-1";
+    const handleNavScroll = (e, id) => {
+        if (window.location.pathname === '/' || window.location.pathname === '') {
+            e.preventDefault();
+            const el = document.getElementById(id);
+            if (el) {
+                const top = el.getBoundingClientRect().top + window.scrollY - 70;
+                window.scrollTo({ top, behavior: 'smooth' });
+            }
+        }
+        setIsOpen(false);
+    };
+
+    const handleHomeScroll = (e) => {
+        if (window.location.pathname === '/' || window.location.pathname === '') {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        setIsOpen(false);
+    };
+
+    const linkStyles = "hover:text-[#DEDB00] transition-colors cursor-pointer";
+    const activeLinkStyles = "text-[#218CA1] w-12 item-center border-b-2 border-[#218CA1] pb-1 cursor-pointer";
 
     return (
         <div
@@ -35,7 +55,7 @@ const Navbar = () => {
         >
             <nav className="flex items-center justify-between px-6 mx-auto max-w-7xl">
                 <div className="flex items-center">
-                    <Link href="/">
+                    <Link href="/" onClick={handleHomeScroll}>
                         <div className="relative cursor-pointer py-2">
                             <img
                                 src="/runtime-solutions-logo.png"
@@ -47,31 +67,32 @@ const Navbar = () => {
                 </div>
 
                 <div className="hidden md:flex items-center space-x-12 text-[#4C4C4C] text-[15px] font-medium">
-                    <Link href="/" className={activeLinkStyles}>
+                    <a href="/#" onClick={handleHomeScroll} className={activeLinkStyles}>
                         Home
-                    </Link>
-                    <Link href="/features" className={linkStyles}>
+                    </a>
+                    <a href="/#features" onClick={(e) => handleNavScroll(e, 'features')} className={linkStyles}>
                         Features
-                    </Link>
-                    <Link href="/blog" className={linkStyles}>
+                    </a>
+                    <a href="/#benefits" onClick={(e) => handleNavScroll(e, 'benefits')} className={linkStyles}>
+                        Benefits
+                    </a>
+                    <a href="/#collaborations" onClick={(e) => handleNavScroll(e, 'collaborations')} className={linkStyles}>
+                        Collaborations
+                    </a>
+                    <a href="/#blogs" onClick={(e) => handleNavScroll(e, 'blogs')} className={linkStyles}>
                         Blog
-                    </Link>
-                    <Link href="/about" className={linkStyles}>
-                        About Us
-                    </Link>
-                    <Link href="/careers" className={linkStyles}>
-                        Careers
-                    </Link>
-                    <Link href="/docs" className={linkStyles}>
-                        Docs
-                    </Link>
+                    </a>
                 </div>
 
                 <div className="hidden md:block md:-mr-4">
                     <button
                         className="text-[12px] px-3 py-2 rounded-full font-medium transition-colors shadow-md cursor-pointer bg-[#218CA1] hover:bg-[#DEDB00] text-white hover:text-black"
                     >
-                        Build Your Platform
+                        <a
+                            href="https://www.runtime-solutions.com/contact/"
+                        >
+                            Build Your Platform
+                        </a>
                     </button>
                 </div>
 
@@ -79,7 +100,11 @@ const Navbar = () => {
                     <button
                         className="text-[10px] px-3 py-2 rounded-full font-semibold transition-colors cursor-pointer bg-[#218CA1] hover:bg-[#DEDB00] text-white hover:text-black"
                     >
-                        Build Your Platform
+                        <a
+                            href="https://www.runtime-solutions.com/contact/"
+                        >
+                            Build Your Platform
+                        </a>
                     </button>
                     <button
                         onClick={() => setIsOpen(!isOpen)}
@@ -99,24 +124,21 @@ const Navbar = () => {
             {isOpen && (
                 <div className="md:hidden bg-white w-full h-[calc(100vh-80px)] overflow-y-auto border-t border-gray-200">
                     <div className="flex flex-col px-6 text-gray-800 font-medium text-[15px]">
-                        <Link href="/" className="py-4 border-b border-gray-200 hover:text-[#DEDB00] transition-colors" onClick={() => setIsOpen(false)}>
+                        <a href="/#" className="py-4 border-b border-gray-200 hover:text-[#DEDB00] transition-colors" onClick={handleHomeScroll}>
                             Home
-                        </Link>
-                        <Link href="/features" className="py-4 border-b border-gray-200 hover:text-[#DEDB00] transition-colors" onClick={() => setIsOpen(false)}>
+                        </a>
+                        <a href="/#features" className="py-4 border-b border-gray-200 hover:text-[#DEDB00] transition-colors" onClick={(e) => handleNavScroll(e, 'features')}>
                             Features
-                        </Link>
-                        <Link href="/blog" className="py-4 border-b border-gray-200 hover:text-[#DEDB00] transition-colors" onClick={() => setIsOpen(false)}>
+                        </a>
+                        <a href="/#benefits" className="py-4 border-b border-gray-200 hover:text-[#DEDB00] transition-colors" onClick={(e) => handleNavScroll(e, 'benefits')}>
+                            Benefits
+                        </a>
+                        <a href="/#collaborations" className="py-4 border-b border-gray-200 hover:text-[#DEDB00] transition-colors" onClick={(e) => handleNavScroll(e, 'collaborations')}>
+                            Collaborations
+                        </a>
+                        <a href="/#blogs" className="py-4 border-b border-gray-200 hover:text-[#DEDB00] transition-colors" onClick={(e) => handleNavScroll(e, 'blogs')}>
                             Blog
-                        </Link>
-                        <Link href="/about" className="py-4 border-b border-gray-200 hover:text-[#DEDB00] transition-colors" onClick={() => setIsOpen(false)}>
-                            About Us
-                        </Link>
-                        <Link href="/careers" className="py-4 border-b border-gray-200 hover:text-[#DEDB00] transition-colors" onClick={() => setIsOpen(false)}>
-                            Careers
-                        </Link>
-                        <Link href="/docs" className="py-4 border-b border-gray-200 hover:text-[#DEDB00] transition-colors" onClick={() => setIsOpen(false)}>
-                            Docs
-                        </Link>
+                        </a>
                     </div>
                 </div>
             )}
