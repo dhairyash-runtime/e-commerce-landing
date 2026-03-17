@@ -110,10 +110,10 @@ const BlogLayout = ({ title, date, readTime, image, children }) => {
             <div className="w-full bg-gradient-to-r from-[#218CA1] to-[#1a7080] py-14 md:py-20">
                 <div className="max-w-[780px] mx-auto text-center px-6">
                     <h2 className="text-white font-semibold text-[24px] md:text-[32px] mb-4">
-                        Ready to Transform Your Content Management?
+                        Ready to Scale Your Online Business?
                     </h2>
                     <p className="text-white/80 text-[15px] md:text-[17px] mb-8 max-w-[520px] mx-auto leading-relaxed">
-                        Discover how Runtime Solutions can build your ideal Custom CMS — tailored, scalable, and secure.
+                        Discover how Runtime Solutions can build your ideal E-Commerce Platform — tailored, fully-featured, and blazing fast.
                     </p>
                     <a
                         href="https://www.runtime-solutions.com/contact/"

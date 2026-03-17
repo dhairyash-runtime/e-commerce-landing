@@ -11,15 +11,15 @@ const BLOGS = [
         description:
             'Discover how Runtime Solutions helps D2C brands and retailers build scalable, feature-rich online stores with modern tech...',
         image: '/blog1.png',
-        link: '#',
+        link: '/blog/blog-1',
     },
     {
         id: 'blog-2',
-        title: 'Multi Vendor Marketplaces: The Complete Guide for 2025',
+        title: 'Multi Vendor Marketplaces: The Complete Guide for 2026',
         description:
             'Everything you need to know about building, launching, and scaling a multi vendor marketplace platform...',
         image: '/blog2.png',
-        link: '#',
+        link: '/blog/blog-2',
     },
     {
         id: 'blog-3',
@@ -27,7 +27,7 @@ const BLOGS = [
         description:
             'As India embraces ONDC, learn how building an ONDC-compliant architecture gives your marketplace a competitive edge...',
         image: '/blog3.png',
-        link: '#',
+        link: '/blog/blog-3',
     },
 ];
 
@@ -100,8 +100,6 @@ const Blogs = () => {
                         <a
                             key={id}
                             href={link}
-                            target="_blank"
-                            rel="noopener noreferrer"
                             ref={(el) => (cardRefs.current[i] = el)}
                             onMouseEnter={() => setIsHovered(true)}
                             onMouseLeave={() => setIsHovered(false)}
